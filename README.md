@@ -1,1 +1,3 @@
-# quran_app
+# quran_ku
+
+A new Flutter project.
